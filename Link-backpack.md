@@ -11,3 +11,5 @@
 _(incl. application edge cases)_
 * [algorithms samples python](https://github.com/keon/algorithms)
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
+# Spherical
+* [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
