@@ -1,4 +1,5 @@
 # Insiration sources
-* `http://halide-lang.org/`
-# Near-live code example (incl. application edge cases)
-* `https://github.com/keon/algorithms`
+* [halide](http://halide-lang.org/)
+# Near-live code example
+_(incl. application edge cases)_
+* [algorithms samples](https://github.com/keon/algorithms)
