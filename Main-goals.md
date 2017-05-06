@@ -6,5 +6,12 @@
   * Low level implementation of blocks
 * "Write once debug everywhere" is not bad. At last you "write once".
 * 1-space change semantics should be avoided
-  * a +b vs a + b vs a+b
-  * a?b:c vs a? b:c vs a ? b:c
+
+
+>     a +b
+>     a + b
+>     a+b
+>     
+>     a?b:c
+>     a? b:c
+>     a ? b:c
