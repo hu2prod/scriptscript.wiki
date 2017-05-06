@@ -1,5 +1,12 @@
 # Insiration sources
+## JS world.
+* [List of languages that compile to JS](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS)
+  * [iced-coffee-script](http://maxtaco.github.io/coffee-script/)
+  * [livescript](http://livescript.net/)
+## non-JS world
 * [halide](http://halide-lang.org/)
+* [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
+  * [ANI](https://code.google.com/archive/p/anic/)
 # Near-live code example
 _(incl. application edge cases)_
 * [algorithms samples](https://github.com/keon/algorithms)
