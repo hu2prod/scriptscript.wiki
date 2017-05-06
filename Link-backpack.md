@@ -7,6 +7,7 @@
 * [halide](http://halide-lang.org/)
 * [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
   * [ANI](https://code.google.com/archive/p/anic/)
+* [zero defects](https://vimeo.com/195846358)
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
