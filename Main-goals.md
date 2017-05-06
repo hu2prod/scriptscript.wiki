@@ -4,6 +4,7 @@
   * Decide where code should be executed. Protocol. Start/restart/stop. Coordinator. Multithread management. Priority. Data locality. CPU cache hidden miss. Perf manual tuning.
   * Write OpenCL kernel
 * Single machine is not enough. Multithreading must have but it's only beginning.
+* Single GPU is not enough. Managing multiple kernels on multiple GPU must be easy.
 * 2+? level design.
   * Top level pipe scheme
   * May be some intermediate level
