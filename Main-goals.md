@@ -1,3 +1,4 @@
+* Easy compose of any-size blocks as Lego
 * "This was last time I wrote function that do X in env Y"
 * Single machine is not enough. Multithreading must have but it's only beginning.
 * 2+? level design.
