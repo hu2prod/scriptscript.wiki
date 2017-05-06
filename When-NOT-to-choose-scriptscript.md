@@ -1,0 +1,9 @@
+* MCU, smartphone CPU or other limited computational resources.
+  * Only some simple setups is ok.
+* Ultra-low-latency constraints (~10 mcs)
+  * Better craft it by hand or get fired, because you will maintain it.
+* Your coders can't lift dumbbells with power of thought.
+  * If they don't understand what they do - you fail.
+  * Good coders can make mistake limited times. Bad coders can do it unlimited times.
+* "We have 3rdparty vendor software 1e6 $ cost. We must use it"
+  * Ok. Eat. It's your own now.
