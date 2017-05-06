@@ -9,4 +9,5 @@
   * [ANI](https://code.google.com/archive/p/anic/)
 # Near-live code example
 _(incl. application edge cases)_
-* [algorithms samples](https://github.com/keon/algorithms)
+* [algorithms samples python](https://github.com/keon/algorithms)
+* [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
