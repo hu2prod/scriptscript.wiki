@@ -7,3 +7,5 @@
   * Good coders can make mistake limited times. Bad coders can do it unlimited times.
 * "We have 3rdparty vendor software 1e6 $ cost. We must use it"
   * Ok. Eat. It's your own now.
+* You know it less than 1 month. You want use it for >1k$/month profit project.
+  * Learn first
