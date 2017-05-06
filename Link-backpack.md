@@ -7,11 +7,13 @@
 * [halide](http://halide-lang.org/)
 * [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
   * [ANI](https://code.google.com/archive/p/anic/)
+## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
+* [carbide](https://alpha.trycarbide.com/)
+* [Стивен Вольфрам: “Внедряя вычисления повсюду”](https://habrahabr.ru/company/wolfram/blog/221487/)
 # Near-live code example
 _(incl. application edge cases)_
 * [algorithms samples python](https://github.com/keon/algorithms)
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
-* [Стивен Вольфрам: “Внедряя вычисления повсюду”](https://habrahabr.ru/company/wolfram/blog/221487/)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
