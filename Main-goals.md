@@ -3,6 +3,11 @@
   * Connect MY service A to MY service B. Sync protocols. Ensure that all works.
   * Decide where code should be executed. Protocol. Start/restart/stop. Coordinator. Multithread management. Priority. Data locality. CPU cache hidden miss. Perf manual tuning.
   * Write OpenCL kernel
+* Prototype and real deploy should be close. Hardware is cheap. Coding time is expensive.
+* 80% performance can be reached using simple rules. Local microtuning is still possible.
+  * Your data may not fit in your memory. Eat it piece-by-piece.
+  * Know cost of operations in hardware (e.g. div, call+ret is expensive; branching, bank conflict on GPU is really bad)
+  * Parallel, Async, Data oriented design is your friends.
 * Single machine is not enough. Multithreading must have but it's only beginning.
 * Single GPU is not enough. Managing multiple kernels on multiple GPU must be easy.
 * 2+? level design.
