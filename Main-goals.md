@@ -16,10 +16,12 @@
   * Low level implementation of blocks
 * "Write once debug everywhere" is not bad. At last you "write once".
 * 1-space change semantics should be avoided
+>     # NOTE. This can't be reached now
 >     a +b
 >     a + b
 >     a+b
 >     
+>     # NOTE. This is reachable by remove ? binary operator, remove a ? space syntax, and ban a? b func call.
 >     a?b:c
 >     a? b:c
 >     a ? b:c
