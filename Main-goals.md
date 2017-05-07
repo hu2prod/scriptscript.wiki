@@ -29,3 +29,8 @@
   * Let compiler decides how to implement it.
   * You can fix it in monitoring.
   * [LATER] You can fix it in special annotations.
+* Blocks are not binded to some programming language. So theoretically is possible to do following:
+  * FPGA firmware with existing pipeline
+  * Generate board gerber files
+* Generic operations e.g. filter, sort come separately but can be optimized in source block.
+  * Some similar stuff Halide do. You have 2 parts of your code: what to do, how to do.
