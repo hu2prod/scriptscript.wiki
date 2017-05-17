@@ -1,11 +1,12 @@
-# Operators
+# Block-template operator
 * Excellent parallel
   * map
   * filter
-* Good parallel
+* Good parallel (local accumulators)
   * reduce   (makes sure that size >= 1)
   * reduce0  (also takes zero element. Can accept zero-sized stream)
   * group_by (in fact it's reduce by google whitepaper)
+  * partition_by (??? должен разделять по условию... формат???)
 * Bad parallel
   * sort
   * unique (alias disctinct)
@@ -18,6 +19,14 @@
   * peek(dst)
   * print (==peek(stdout))
 # Frame operators
-* Pack N frames into 1. Pack each block to make it operational over N-subblock-frame
+* Pack N frames into 1.
 * Unpack 1 frame into N. (in fact combos with pack-blocking)
+# Block operators
+* Pack each block to make it operational over N-subblock-frame
+  * unroll
+  * vectorize
 
+# Dark magic ???
+* Loop struct detect size/format tuning
+* CPU time quant granularity rounding/tuning (enough work for thread)
+* CPU cache line tuning
