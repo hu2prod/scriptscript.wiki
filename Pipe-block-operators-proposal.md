@@ -13,9 +13,11 @@
   * skip
   * limit
   * any
-  * each
+  * all
 * Debug
   * peek(dst)
   * print (==peek(stdout))
 # Frame operators
 * Pack N frames into 1. Pack each block to make it operational over N-subblock-frame
+* Unpack 1 frame into N. (in fact combos with pack-blocking)
+
