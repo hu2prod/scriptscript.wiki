@@ -3,7 +3,9 @@
   * map
   * filter
 * Good parallel
-  * reduce
+  * reduce   (makes sure that size >= 1)
+  * reduce0  (also takes zero element. Can accept zero-sized stream)
+  * group_by (in fact it's reduce by google whitepaper)
 * Bad parallel
   * sort
   * unique (alias disctinct)
