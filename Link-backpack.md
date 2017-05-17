@@ -3,12 +3,13 @@
 * [List of languages that compile to JS](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS)
   * [iced-coffee-script](http://maxtaco.github.io/coffee-script/)
   * [livescript](http://livescript.net/)
+* [prepack](https://prepack.io/)
 ## non-JS world
 * [halide](http://halide-lang.org/)
 * [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
   * [ANI](https://code.google.com/archive/p/anic/)
 * [zero defects](https://vimeo.com/195846358)
-* [prepack](https://prepack.io/)
+* [Best way to write parallel applications is not to have think about parallelism](https://www.youtube.com/watch?v=j5UK83ew9KQ)
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
