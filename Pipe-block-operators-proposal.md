@@ -27,6 +27,6 @@
   * vectorize
 
 # Black magic ???
-* Loop struct detect size/format tuning
+* Loop Stream Detector size/format tuning
 * CPU time quant granularity rounding/tuning (enough work for thread)
 * CPU cache line tuning
