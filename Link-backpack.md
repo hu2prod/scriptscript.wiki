@@ -9,7 +9,9 @@
 * [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
   * [ANI](https://code.google.com/archive/p/anic/)
 * [zero defects](https://vimeo.com/195846358)
-* [Best way to write parallel applications is not to have think about parallelism](https://www.youtube.com/watch?v=j5UK83ew9KQ)
+* [Is Your Code Parallel-Ready? (Java conf)](https://www.youtube.com/watch?v=j5UK83ew9KQ)
+  * Best way to write parallel applications is not to have think about parallelism
+  * Code should be agnostic about its execution mode
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
