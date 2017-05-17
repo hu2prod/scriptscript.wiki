@@ -26,7 +26,7 @@
   * unroll
   * vectorize
 
-# Dark magic ???
+# Black magic ???
 * Loop struct detect size/format tuning
 * CPU time quant granularity rounding/tuning (enough work for thread)
 * CPU cache line tuning
