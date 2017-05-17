@@ -6,6 +6,7 @@
 * [prepack](https://prepack.io/)
 ## non-JS world
 * [halide](http://halide-lang.org/)
+  * Big idea: separate algorithm from optimization
 * [Шесть парадигм программирования, которые изменят ваш взгляд на код](https://habrahabr.ru/company/everydaytools/blog/327898/)
   * [ANI](https://code.google.com/archive/p/anic/)
 * [zero defects](https://vimeo.com/195846358)
