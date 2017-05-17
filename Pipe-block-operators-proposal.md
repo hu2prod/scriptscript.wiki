@@ -28,5 +28,6 @@
 
 # Black magic ???
 * Loop Stream Detector size/format tuning
+  * (some info)[http://www.anandtech.com/show/2594/4]
 * CPU time quant granularity rounding/tuning (enough work for thread)
 * CPU cache line tuning
