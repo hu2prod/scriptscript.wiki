@@ -26,6 +26,11 @@
   * unroll
   * vectorize
 
+# Alignment
+* Array of objects
+* Object of arrays
+  * Object of mixed arrays (fusing same type into single array, partial fusing)
+
 # Black magic ???
 * Loop Stream Detector size/format tuning
   * [some info](http://www.anandtech.com/show/2594/4)
