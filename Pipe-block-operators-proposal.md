@@ -67,7 +67,8 @@
     * `barrier<remote,can_drop>` don't make retry wrapper. Latency matters, "all frame must be processed" not matters
 
 # Throuput control
-* `fifo`
+* `fifo` can be between machines.
+  * `wheel_barrier<size>` single machine only. Producer/consumer separated by cycle buffer. 2 locks read, write. Limits producer if buffer filled.
 * `throttle`
 * `busy_drop<timeout>` drops frame if timeout occurs on right side. So right side will not be overloaded.
 * `stop_barrier` stop event cause stop frame propagation on this point
