@@ -1,32 +1,32 @@
 # Block-template operator
 * Excellent parallel
-  * map
-  * filter
+  * `map`
+  * `filter`
 * Good parallel (local accumulators)
-  * reduce   (makes sure that size >= 1)
-  * reduce0  (also takes zero element. Can accept zero-sized stream)
-  * group_by (in fact it's reduce by google whitepaper)
-  * partition_by (??? должен разделять по условию... формат???)
+  * `reduce`   (makes sure that size >= 1)
+  * `reduce0`  (also takes zero element. Can accept zero-sized stream)
+  * `group_by` (in fact it's reduce by google whitepaper)
+  * `partition_by` (??? должен разделять по условию... формат???)
 * Bad parallel
-  * sort
-  * unique (alias disctinct)
+  * `sort`
+  * `unique` (alias disctinct)
 * Shrinkable
-  * skip
-  * limit
-  * any
-  * all
+  * `skip`
+  * `limit`
+  * `any`
+  * `all`
 * Debug
-  * peek(dst)
-  * print (==peek(stdout))
+  * `peek`
+  * `print` (==peek(stdout))
 
 # Frame operators
-* Pack N frames into 1.
-* Unpack 1 frame into N. (in fact combos with pack-blocking)
+* `pack` N frames into 1.
+* `unpack` 1 frame into N. (in fact combos with pack-blocking)
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
-  * unroll
-  * vectorize
+  * `unroll`
+  * `vectorize`
 
 # Alignment
 * Array of objects (default)
