@@ -32,6 +32,9 @@
 * `pack<3>` N frames into 1.
 * `unpack 'field'` 1 frame into N. (in fact combos with pack-blocking)
 * `window<size,step=1>` e.g. `pack<3>` == `window<3,3>`
+* `batch<1s,1000>` collect all frames up to first limit: 1 sec or 1000 elements
+  * `batch<1s>`
+  * `batch<1000>` == `pack<1000>`
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
