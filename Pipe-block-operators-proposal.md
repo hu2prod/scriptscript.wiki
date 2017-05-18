@@ -28,7 +28,7 @@
   * unroll
   * vectorize
 
-# Alignment ?
+# Alignment
 * Array of objects (default)
 * Object of arrays
   * Object of mixed arrays
@@ -49,5 +49,7 @@
 * Loop Stream Detector size/format tuning
   * [some info](http://www.anandtech.com/show/2594/4)
   * [intel info](https://software.intel.com/en-us/node/605618)
-* CPU time quant granularity rounding/tuning (enough work for thread)
 * CPU cache line tuning
+  * e.g. frame_size=1MB # Causes autotuner pack block-operations in blob that will precess 1MB data frame per tick. Round down, but at last 1 (will provide warning if constrain not met).
+* CPU time quant granularity rounding/tuning (enough work for thread)
+  * e.g. time_frame=1ms # similar to frame_size
