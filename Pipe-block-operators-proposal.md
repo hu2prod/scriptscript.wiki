@@ -50,6 +50,6 @@
   * [some info](http://www.anandtech.com/show/2594/4)
   * [intel info](https://software.intel.com/en-us/node/605618)
 * CPU cache line tuning
-  * `frame_size=1MB` # Causes autotuner pack block-operations in blob that will precess 1MB data frame per tick. Round down, but at last 1 (will provide warning if constrain not met).
+  * `frame_size<1MB>` # Causes autotuner pack block-operations in blob that will precess 1MB data frame per tick. Round down, but at last 1 (will provide warning if constrain not met).
 * CPU time quant granularity rounding/tuning (enough work for thread)
-  * `time_frame=1ms` # similar to frame_size
+  * `time_frame<1ms>` # similar to frame_size
