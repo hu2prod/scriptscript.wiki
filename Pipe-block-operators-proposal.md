@@ -70,6 +70,10 @@
 * `stop_barrier` stop event cause stop frame propagation on this point
   * `stop_barrier_fifo` will store all frames in fifo during stopping, send on resume
 
+# Wrapper combo
+* `barrier(pipeline)` == `| barrier | pipeline | barrier |`
+* `resource_lock(resource_list, pipeline)` resource list lock is transaction. Timeout passed as resource.
+
 # Black magic ???
 * Loop Stream Detector size/format tuning
   * [some info](http://www.anandtech.com/show/2594/4)
