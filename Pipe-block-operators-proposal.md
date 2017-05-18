@@ -73,6 +73,7 @@
 * `stop_barrier` stop event cause stop frame propagation on this point
   * `stop_barrier_fifo` will store all frames in fifo during stopping, send on resume
 * `reject_barrier` will not pass frame if frame id was interrupted by sender (stop signal). (Don't waste computation time if task already not needed)
+* `warm_up({metric,max_acceleration,time_window,deceleration_over_time})` limits rate acceleration (accident rate grow can kill some services)
 
 # Wrapper combo
 * `barrier(pipeline)` == `| barrier | pipeline | barrier |`
