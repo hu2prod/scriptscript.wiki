@@ -13,6 +13,7 @@
 * [Is Your Code Parallel-Ready? (Java conf)](https://www.youtube.com/watch?v=j5UK83ew9KQ)
   * Best way to write parallel applications is not to have think about parallelism
   * Code should be agnostic about its execution mode
+* [Прикладная многопоточность](https://www.youtube.com/watch?v=8piqauDj2yo)
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
