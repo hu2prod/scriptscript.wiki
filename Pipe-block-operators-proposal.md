@@ -10,6 +10,7 @@
   * `partition_by(pred)` (??? должен разделять по условию... формат???)
 * Bad parallel
   * `sort<asc>(field)`
+  * `sort<asc>(field1,field2)` Field2 used if field1 was equal
   * `sort<asc>(fn)`
   * `unique(field)` (alias disctinct)
   * `unique(fn)`
