@@ -33,11 +33,13 @@
 * Object of arrays
   * Object of mixed arrays
     * Fusing same type into single array
+      * pow 2 fusing
     * Partial fusing
     * Rest trash into object
   * How to
     * `align<unroll,separate>`  # Default=object of arrays, may be overriden
       * `align_fuse 'field_a', 'field_b'` # Force fuse N fields. Transitive. Must be same type in first implementations.
+        * `align_fuse<4> 'r', 'g', 'b'`   # Will fill 4th position with 0
       * `align_fuse_type 'type_name'`     # Force fuse for all fields of specified type
       * `align_rest 'field_a'`            # Force field be not unrolled, but putted in "rest" object
     * `align<unroll,type_fuse>` # Default=object of arrays, all fields of same type fused
