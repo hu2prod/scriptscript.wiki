@@ -43,6 +43,7 @@
     * `align<unroll,type_fuse>` # Default=object of arrays, all fields of same type fused
     * `align<unroll,manual>`    # Default=all in "rest" object
       * `align_unroll 'field'`    # Remove from rest. Multiple field same as align_fuse. So use 1-liners for separate unroll.
+    * `align<>` # allows autotuner make special alignment for this specific thread (useful for pipe split/join)
 
 
 # Black magic ???
