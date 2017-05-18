@@ -10,6 +10,7 @@
   * `partition_by(pred)` (??? должен разделять по условию... формат???)
     * `split(object)`
     * `split<size_of_predicate_window=1,step=1>(pred)`
+  * `reduce_window_sub<size,step=1>(fn,sub_fn)` uses subtract function for 2op update of accumulator.
 * Bad parallel
   * `sort<asc>(field)`
   * `sort<asc>(field1,field2)` field2 used if field1 was equal
