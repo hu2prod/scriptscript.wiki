@@ -8,6 +8,8 @@
   * `group_by(field)`    (in fact it's reduce by google whitepaper)
   * `group_by(fn)`
   * `partition_by(pred)` (??? должен разделять по условию... формат???)
+    * `split(object)`
+    * `split<size_of_predicate_window=1,step=1>(pred)`
 * Bad parallel
   * `sort<asc>(field)`
   * `sort<asc>(field1,field2)` field2 used if field1 was equal
@@ -28,6 +30,7 @@
 # Frame operators
 * `pack<3>` N frames into 1.
 * `unpack 'field'` 1 frame into N. (in fact combos with pack-blocking)
+* `window<size,step=1>` e.g. `pack<3>` == `window<3,3>`
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
