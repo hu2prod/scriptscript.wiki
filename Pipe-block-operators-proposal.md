@@ -72,6 +72,7 @@
 * `busy_drop<timeout>` drops frame if timeout occurs on right side. So right side will not be overloaded.
 * `stop_barrier` stop event cause stop frame propagation on this point
   * `stop_barrier_fifo` will store all frames in fifo during stopping, send on resume
+* `reject_barrier` will not pass frame if frame id was interrupted by sender (stop signal). (Don't waste computation time if task already not needed)
 
 # Wrapper combo
 * `barrier(pipeline)` == `| barrier | pipeline | barrier |`
