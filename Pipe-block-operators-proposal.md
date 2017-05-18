@@ -57,6 +57,16 @@
       * `align_unroll 'field'`    # Remove from rest. Multiple field same as align_fuse. So use 1-liners for separate unroll.
     * `align<>` # allows autotuner make special alignment for this specific thread (useful for pipe split/join)
 
+# Compute unit separator
+* `barrier` Splits manually pipeline into chunks that can be mapped on different compute units
+  * `barrier<local>` only same machine
+  * `barrier<remote,durable=true>` left and right are splitable on different machines
+    * `barrier<remote,can_drop>` don't make retry wrapper. Latency matters, "all frame must be processed" not matters
+
+# Throuput control
+* `fifo`
+* `throttle`
+* `busy_drop<timeout>` drops frame if timeout occurs on right side. So right side will not be overloaded.
 
 # Black magic ???
 * Loop Stream Detector size/format tuning
