@@ -1,32 +1,37 @@
 # Block-template operator
 * Excellent parallel
-  * `map`
-  * `filter`
+  * `map(fn)`
+  * `filter(pred)`
 * Good parallel (local accumulators)
-  * `reduce`   (makes sure that size >= 1)
-  * `reduce0`  (also takes zero element. Can accept zero-sized stream)
-  * `group_by` (in fact it's reduce by google whitepaper)
-  * `partition_by` (??? должен разделять по условию... формат???)
+  * `reduce(fn)`         (makes sure that size >= 1)
+  * `reduce0(zero, fn)`  (also takes zero element. Can accept zero-sized stream)
+  * `group_by(field)`    (in fact it's reduce by google whitepaper)
+  * `group_by(fn)`
+  * `partition_by(pred)` (??? должен разделять по условию... формат???)
 * Bad parallel
-  * `sort`
-  * `unique` (alias disctinct)
+  * `sort<asc>(field)`
+  * `sort<asc>(fn)`
+  * `unique(field)` (alias disctinct)
+  * `unique(fn)`
 * Shrinkable
-  * `skip`
-  * `limit`
-  * `any`
-  * `all`
+  * `skip(count)`
+  * `skip(pred)`
+  * `limit(count)`
+  * `limit(pred)`
+  * `any(pred)`
+  * `all(pred)`
 * Debug
-  * `peek`
+  * `peek(dst)`
   * `print` (==peek(stdout))
 
 # Frame operators
-* `pack` N frames into 1.
-* `unpack` 1 frame into N. (in fact combos with pack-blocking)
+* `pack<3>` N frames into 1.
+* `unpack 'field'` 1 frame into N. (in fact combos with pack-blocking)
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
-  * `unroll`
-  * `vectorize`
+  * `unroll<4>`
+  * `vectorize<4>` will vectorize dividable part of unrolled
 
 # Alignment
 * Array of objects (default)
