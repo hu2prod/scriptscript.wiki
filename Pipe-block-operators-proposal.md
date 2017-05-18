@@ -14,9 +14,9 @@
   * `unique(field)` (alias disctinct)
   * `unique(fn)`
 * Shrinkable
-  * `skip(count)`
+  * `skip(count)` -> `skip<count>`
   * `skip(pred)`
-  * `limit(count)`
+  * `limit(count)` -> `limit<count>`
   * `limit(pred)`
   * `any(pred)`
   * `all(pred)`
