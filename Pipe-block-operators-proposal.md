@@ -29,5 +29,6 @@
 # Black magic ???
 * Loop Stream Detector size/format tuning
   * [some info](http://www.anandtech.com/show/2594/4)
+  * [intel info](https://software.intel.com/en-us/node/605618)
 * CPU time quant granularity rounding/tuning (enough work for thread)
 * CPU cache line tuning
