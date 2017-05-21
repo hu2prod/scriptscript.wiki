@@ -24,3 +24,5 @@ _(incl. application edge cases)_
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
+# Experimental
+* [P language](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
