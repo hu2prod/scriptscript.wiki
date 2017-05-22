@@ -16,3 +16,4 @@
   * You can't monitor this case properly. You need save and look history of all actor create/destroy.
   * Realm execution policy accepting 2 sec for moving computation node (1 sec for unmount+save, 1 sec for mount on new place)
 * Application == topology. You change topology only when you change application or when you want to debug something. No manual topology changes on prod. You can still do it, but SS assumes that topology changes not too often and only due code change (execution plan is also code).
+* You can track possibly infinite functions. You can track loop (possible distributed loop deadlock).
