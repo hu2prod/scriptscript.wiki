@@ -12,3 +12,6 @@
 * You can see message queue in reciever function, but it's not recommended as common practice.
 * You can expose API explicit and say "this is an Actor".
 * You can specify named probes for test purposes.
+* Actor per request is bad practice.
+  * You can't monitor this case properly. You need save and look history of all actor create/destroy.
+  * Realm execution policy accepting 2 sec for moving computation node (1 sec for unmount+save, 1 sec for mount on new place)
