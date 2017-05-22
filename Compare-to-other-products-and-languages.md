@@ -1,5 +1,5 @@
 ## *-coffee-script
-* `|` `||` `&` `&&` operators are dropped. Use `or`, `and`. You can apply it to bool or int type. Semantics detected over type inference.
+* `|` `||` `&` `&&` operators are dropped. Use `or`, `and`. You can apply it to bool or int type. Semantics is detected over type inference.
 * `await defer` is good but streaming is much more powerful.
 
 ## GridGain
