@@ -1,3 +1,4 @@
+**NOTE This is FUTURE feature comparison. 90% of this is NOT implemented now**
 ## *-coffee-script
 * `|` `||` `&` `&&` operators are dropped. Use `or`, `and`. You can apply it to bool or int type. Semantics is detected over type inference.
 * `await defer` is good but streaming is much more powerful.
@@ -17,3 +18,4 @@
   * Realm execution policy accepting 2 sec for moving computation node (1 sec for unmount+save, 1 sec for mount on new place)
 * Application == topology. You change topology only when you change application or when you want to debug something. No manual topology changes on prod. You can still do it, but SS assumes that topology changes not too often and only due code change (execution plan is also code).
 * You can track possibly infinite functions. You can track loop (possible distributed loop deadlock).
+* There is no dead letter. You must wrap pipeline in ticketing wrapper so when your tickets dropped you will recieve logs in specific place.
