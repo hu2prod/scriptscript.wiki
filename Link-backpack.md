@@ -14,9 +14,6 @@
   * Best way to write parallel applications is not to have think about parallelism
   * Code should be agnostic about its execution mode
 * [Прикладная многопоточность](https://www.youtube.com/watch?v=8piqauDj2yo)
-## Distributed * (computing, caching, streaming)
-* [GridGain](https://habrahabr.ru/post/271475/)
-* Akka ???
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
@@ -30,3 +27,6 @@ _(incl. application edge cases)_
 # Experimental
 * [P language (manual)](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
+## Distributed * (computing, caching, streaming)
+* [GridGain](https://habrahabr.ru/post/271475/)
+* Akka ???
