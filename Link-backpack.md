@@ -15,7 +15,7 @@
   * Code should be agnostic about its execution mode
 * [Прикладная многопоточность](https://www.youtube.com/watch?v=8piqauDj2yo)
 ## Distributed * (computing, caching, streaming)
-* (GridGain)[https://habrahabr.ru/post/271475/]
+* [GridGain](https://habrahabr.ru/post/271475/)
 * Akka ???
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
