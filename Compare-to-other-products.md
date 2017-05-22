@@ -1,3 +1,6 @@
+## *-coffee-script
+* `|` `||` `&` `&&` operators are dropped. Use `or`, `and`. You can apply it to bool or int type.
+
 ## GridGain
 * SS is not ACID by default, and SS has no rich distributed primitives for syncronization.
 * SS is not Java-friendly by default.
