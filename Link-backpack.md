@@ -29,4 +29,4 @@ _(incl. application edge cases)_
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
 ## Distributed * (computing, caching, streaming)
 * [GridGain](https://habrahabr.ru/post/271475/)
-* Akka
+* [Akka](https://www.youtube.com/watch?v=Cc2QtbjUX60)
