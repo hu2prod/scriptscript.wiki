@@ -27,6 +27,7 @@ _(incl. application edge cases)_
 # Experimental
 * [P language (manual)](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
+* Vaadin?
 ## Distributed * (computing, caching, streaming)
 * [GridGain](https://habrahabr.ru/post/271475/)
 * [Akka](https://www.youtube.com/watch?v=Cc2QtbjUX60)
