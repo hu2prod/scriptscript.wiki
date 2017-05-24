@@ -1,4 +1,5 @@
-*NOTE This is only theory right now. Full implementation will be later.*
+**NOTE This is only theory right now. Full implementation will be later.**
+
 # Sync
 ## 1-frame
 Simplest example
