@@ -34,3 +34,4 @@
   * Generate board gerber files
 * Generic operations e.g. filter, sort come separately but can be optimized in source block.
   * Some similar stuff Halide do. You have 2 parts of your code: what to do, how to do.
+* NPE should be avoided by type inference.
