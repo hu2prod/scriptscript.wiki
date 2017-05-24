@@ -1,3 +1,4 @@
+*NOTE This is only theory right now. Full implementation will be later.*
 # Sync
 ## 1-frame
 Simplest example
@@ -128,3 +129,43 @@ This code will have coffee-script equivalent
       dst.push v-avg
 
 Note that `(t)->t-avg` has exactly same frame count as `[1,2,3]`, but other loop created. Join will check that all branches have same frame count. And only at this case it produce 1 loop. All other cases there would be multiple loops
+
+# Async
+Any pipeline block produces a process that can be assigned to a variable. You can operate process with API.
+
+    proc = a | b | c
+    proc.start()
+    proc.pause()
+    proc.stop()
+
+If pipeline is not assigned to any variable, it starts implicitly.\\ 
+Async makes this more interesting, but have pretty same syntax with a lot different code generated.
+
+   each 1h | "hello world" | stdout
+
+Here we used new things. `each` is async function that use `setInterval` and emit frame each 1 hour. "hello world" const replaces current frame with const. CoffeeScript equivalent
+
+   setTimeout ()->
+     console.log "hello world"
+   , 60*60*1000
+
+using sink alias in non-pipeline code will force barrier creation. So you will wait until sink would be resolved
+
+    [1,2,3] | rate 1rps | dst
+    # some code
+    console.log dst
+
+in CoffeeScript
+
+    src = [1,2,3]
+    anonymous_process = (on_end)->
+      res = []
+      for v in src
+        dst.push v
+        await setTimeout defer(), 1000
+      on_end null res
+    # some code
+    await anonymous_process defer(err, dst); throw err if err
+    console.log dst
+
+You can make lazy calculations with pipelines. Alias with no use will be cutted by compiler. Alias that are not 100% be accessed will call function-wrapper that have all needed logic only if that calculation is really needed.
