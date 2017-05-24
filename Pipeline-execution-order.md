@@ -142,13 +142,13 @@ Any pipeline block produces a process that can be assigned to a variable. You ca
 If pipeline is not assigned to any variable, it starts implicitly.\\ 
 Async makes this more interesting, but have pretty same syntax with a lot different code generated.
 
-   each 1h | "hello world" | stdout
+    each 1h | "hello world" | stdout
 
 Here we used new things. `each` is async function that use `setInterval` and emit frame each 1 hour. "hello world" const replaces current frame with const. CoffeeScript equivalent
 
-   setTimeout ()->
-     console.log "hello world"
-   , 60*60*1000
+    setTimeout ()->
+      console.log "hello world"
+    , 60*60*1000
 
 using sink alias in non-pipeline code will force barrier creation. So you will wait until sink would be resolved
 
