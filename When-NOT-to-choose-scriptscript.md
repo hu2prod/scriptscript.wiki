@@ -9,3 +9,5 @@
   * Ok. Eat. It's your own now.
 * You know it less than 1 month. You want use it for >1k$/month profit project.
   * Learn first
+* This is your first programming language. Just don't. It's not a simpliest thing.
+* You need make task that can be done in less than 1 hour. Just take other programming language (JavaScript, CoffeeScript).
