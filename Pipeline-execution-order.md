@@ -41,6 +41,36 @@ You can code less with joined pipes. Here is split example
           | (t)->t/100000 | ton
 
 This can make your code 1 useless variable less.
+## Join
+You can use 2 result from different alias
+
+   1 | a
+   2 | b
+   a+b | c
+
+You can use join syntax
+
+   1 |
+   2 |
+     | $1+$2 | c
+
+This combos with split syntax
+
+   src | make_op1 |
+       | make_op2 |
+                  | $1+$2 | dst
+
+So you can make more visual-friendy diagramms. This code will have coffee-script equivalent
+
+    dst = []
+    for v in src
+      tmp1 = make_op1 v
+      tmp2 = make_op2 v
+      dst.push tmp1+tmp2
+      reduce_accumulator1 += v
+
+*BEWARE* `|` symbol must be at same position. Tabs are not allowed. In strict mode | allowed only at %10 columns for forcing better formating.
+
 ## Clocking
 Clocking is important for understanding how pipeline will be unrolled into sequentian code.
 Let's try multiframe example
@@ -81,6 +111,20 @@ Note that some code generated before main loop and some after. That's because in
     [1,2,3] | reduce0 0, (a,b)->a+b | stdout
     # 3     | 3                   1 | 1
 
-Things became more complex with split/join
+Things became more complex with split/join.
 
-    [1,2,3] | 
+    [1,2,3] | reduce0 0, (+) | avg | 
+            |                |     | (t)->t-avg | dst
+
+This code will have coffee-script equivalent
+
+    reduce_accumulator1 = 0
+    src = [1,2,3]
+    for v in src
+      reduce_accumulator1 += v
+    avg = reduce_accumulator1
+    dst = []
+    for v in src
+      dst.push v-avg
+
+Note that `(t)->t-avg` has exactly same frame count as `[1,2,3]`, but other loop created. Join will check that all branches have same frame count. And only at this case it produce 1 loop. All other cases there would be multiple loops
