@@ -29,6 +29,7 @@ _(incl. application edge cases)_
   * [OpenCV API](http://docs.opencv.org/2.4/modules/refman.html)
   * [Wolfram Mathematica image processing API](https://reference.wolfram.com/language/guide/ImageProcessing.html)
   * [Matlab image processing API](https://www.mathworks.com/products/image.html)
+    * [Piotr's computer vision](https://pdollar.github.io/toolbox/)
   * [LabView image processing API](http://www.ni.com/example/6712/en/)
   * [ImageMagick API with NICE REAL examples](http://www.imagemagick.org/script/index.php)
   * [Matrox imaging library (MIL)](http://www.matrox.com/imaging/media/pdf/products/mil/b_mil.pdf)
