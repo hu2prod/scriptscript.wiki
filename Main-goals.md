@@ -63,4 +63,5 @@
 * Image processing
 * Simulators, solvers, complex game assistants/stats-mans
 * Multi-threading, -machine, -architecture
+* High performance demand applications
 * Cryptography acceleration + fast prototyping
