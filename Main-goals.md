@@ -1,3 +1,11 @@
+# Initial reason
+* I tired to rewrite same code 5+ times for different optimizations/languages.
+  * I tired to make different mistakes in different implementations.
+* [Iced]CoffeeScript is dead. When i start to use it it was 5-year-ahead language. Now it's collaborationist in ES6-ES7 family. With not-so-good generator support, not making any new braking feature in 5 years.
+* I have enough experience to make tool for myself. I have 3-5 failed tools, I know my and my older tools good and bad parts.
+* Vuejs is 1 developer at start project with good success story. So I can too.
+* React is good example how to break compatibility with all other world and develop lots of new stuff in separate universe. So SS is the same separate universe.
+# Current direction
 * Easy compose of any-size blocks as Lego
 * "This was last time I wrote function that do X in env Y"
   * Connect MY service A to MY service B. Sync protocols. Ensure that all works.
