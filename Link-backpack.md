@@ -27,6 +27,7 @@ _(incl. application edge cases)_
 * [OpenCV API](http://docs.opencv.org/2.4/modules/refman.html)
 * [Wolfram Mathematica image processing API](https://reference.wolfram.com/language/guide/ImageProcessing.html)
 * [Matlab image processing API](https://www.mathworks.com/products/image.html)
+* [ImageMagick API](http://www.imagemagick.org/script/index.php)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
 * [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
