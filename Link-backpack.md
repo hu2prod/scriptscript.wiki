@@ -24,6 +24,7 @@ _(incl. application edge cases)_
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
+* [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
 # Experimental
 * [P language (manual)](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
