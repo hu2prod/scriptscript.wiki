@@ -31,6 +31,7 @@ _(incl. application edge cases)_
   * [LabView image processing API](http://www.ni.com/example/6712/en/)
   * [ImageMagick API with NICE REAL examples](http://www.imagemagick.org/script/index.php)
   * [Matrox imaging library (MIL)](http://www.matrox.com/imaging/media/pdf/products/mil/b_mil.pdf)
+  * [Mathcad image processing](http://www.adeptscience.co.uk/products/mathsim/mathcad/mathcad-add-ons-image-processing-extension-pack.html)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
 * [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
