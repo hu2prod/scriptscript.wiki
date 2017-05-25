@@ -59,7 +59,7 @@
   * Dynamic applications
   * SPA
   * Scraping
-* DB, events
+* DB, pubsub
 * Image processing
 * Simulators, solvers, complex game assistants/stats-mans
 * Multi-threading, -machine, -architecture
