@@ -15,3 +15,7 @@
 * You doesn't have at least fullHD screen. 40-52" 4k+ is recommended.
 * Probably you should not use vi/vim + SS. Notepad++/sublime is ok with coffeescript highlight plugin.
 * You blindly love tabs. Tabs are banned in SS.
+* You are not tired with your favorite programming language. You have profit? You have fun? If yes, so you don't need SS. SS is for super power and super responsibility, you might not ready to take that path.
+* You don't know javascript. Javascript required for coffeescript. You might want to fix some in SS sources. Also javascript is backend for SS execution, you can choose Rust but Rust's requirements are higher.
+* You don't understand borrow checker in Rust. I strictly recommend that you undestand high-performance backend for SS.
+* You don't want to learn something new. SS breaking almost all things and patterns in programming language development. SS use is also far from easy. You must understand how works grammar, type inference, pipeline clocking etc. You will not have easy-to-undestand error messages. You will go to the sourcecode really soon after 1-3 fails.
