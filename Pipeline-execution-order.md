@@ -46,21 +46,21 @@ This can make your code 1 useless variable less.
 ## Join
 You can use 2 result from different alias
 
-   1 | a
-   2 | b
-   a+b | c
+    1 | a
+    2 | b
+    a+b | c
 
 You can use join syntax
 
-   1 |
-   2 |
-     | $1+$2 | c
+    1 |
+    2 |
+      | $1+$2 | c
 
 This combos with split syntax
 
-   src | make_op1 |
-       | make_op2 |
-                  | $1+$2 | dst
+    src | make_op1 |
+        | make_op2 |
+                   | $1+$2 | dst
 
 So you can make more visual-friendy diagramms. This code will have coffee-script equivalent
 
