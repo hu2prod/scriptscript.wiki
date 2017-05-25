@@ -24,6 +24,7 @@ _(incl. application edge cases)_
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
 ## Image processing
 * [wiki Digital image transformations](https://en.wikipedia.org/wiki/Digital_image_processing)
+* [Image algorithms samples with cool slides](http://www.csd.uwo.ca/courses/CS4487a/Lectures/lec01_intro.pdf)
 * Popular packages
   * [OpenCV API](http://docs.opencv.org/2.4/modules/refman.html)
   * [Wolfram Mathematica image processing API](https://reference.wolfram.com/language/guide/ImageProcessing.html)
