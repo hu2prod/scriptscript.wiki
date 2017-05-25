@@ -12,3 +12,4 @@
 * This is your first programming language. Just don't. It's not a simpliest thing.
 * You need make task that can be done in less than 1 hour. Just take other programming language (JavaScript, CoffeeScript).
 * You don't understand pipelines. Seriously, SS has average type inference and very strict operator set. Use TypeScript, CoffeeScript, LiveScript or IcedCoffeeScript instead, they have more pros.
+* You doesn't have at least fullHD screen. 40-52" 4k+ is recommended.
