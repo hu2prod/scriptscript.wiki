@@ -22,6 +22,7 @@
 _(incl. application edge cases)_
 * [algorithms samples python](https://github.com/keon/algorithms)
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
+* [text processing](https://nlpub.ru/%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0_%D1%82%D0%B5%D0%BA%D1%81%D1%82%D0%B0)
 ## Image processing
 * [wiki Digital image transformations](https://en.wikipedia.org/wiki/Digital_image_processing)
 * [Image algorithms samples with cool slides](http://www.csd.uwo.ca/courses/CS4487a/Lectures/lec01_intro.pdf)
