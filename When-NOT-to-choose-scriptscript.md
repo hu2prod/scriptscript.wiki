@@ -19,3 +19,4 @@
 * You don't know javascript. Javascript required for coffeescript. You might want to fix some in SS sources. Also javascript is backend for SS execution, you can choose Rust but Rust's requirements are higher.
 * You don't understand borrow checker in Rust. I strictly recommend that you undestand high-performance backend for SS.
 * You don't want to learn something new. SS breaking almost all things and patterns in programming language development. SS use is also far from easy. You must understand how works grammar, type inference, pipeline clocking etc. You will not have easy-to-undestand error messages. You will go to the sourcecode really soon after 1-3 fails.
+* If gentoo is too hard for you. SS has ~same learning curve and application scope. You should not use same instrument for all tasks, but it happens often. Gentoo same as SS is not the best in all cases.
