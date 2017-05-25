@@ -32,6 +32,7 @@ _(incl. application edge cases)_
   * [ImageMagick API with NICE REAL examples](http://www.imagemagick.org/script/index.php)
   * [Matrox imaging library (MIL)](http://www.matrox.com/imaging/media/pdf/products/mil/b_mil.pdf)
   * [Mathcad image processing](http://www.adeptscience.co.uk/products/mathsim/mathcad/mathcad-add-ons-image-processing-extension-pack.html)
+* [efg2 link collection for image processing](http://www.efg2.com/Lab/Library/ImageProcessing/Algorithms.htm)
 ## Power constructors
 * [d3 charts](https://d3js.org/)
 # Spherical
