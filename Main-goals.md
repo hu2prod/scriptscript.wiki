@@ -43,6 +43,8 @@
 * Generic operations e.g. filter, sort come separately but can be optimized in source block.
   * Some similar stuff Halide do. You have 2 parts of your code: what to do, how to do.
 * NPE should be avoided by type inference.
+* Application scheme at top level should fit 52" 4k monitor. So long expressions is ok. Scheme formatting should be reasonably beautiful.
+
 # Compilation targets
 * Javascript
   * +optional asm js (no string support)
@@ -53,6 +55,7 @@
   * Altera
   * Xilinx
 * ??? Xeon PHI
+
 # Scope
 * Bash script replacement
 * Web
