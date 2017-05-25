@@ -73,6 +73,13 @@ So you can make more visual-friendy diagramms. This code will have coffee-script
 
 *BEWARE* `|` symbol must be at same position. Tabs are not allowed. In strict mode `|` allowed only at `%10==0` columns for forcing better formating.
 
+**Note.** Join depends on which line you make continuation.
+ * Separate line.
+   * By default checks that all branches has same frame count.
+   * There are some special join functions that can make specific operations over results in different branches.
+     * join
+     * cross join
+ * Shared line with some branch. Will take frame count from this line. All other lines accessible with aliasing.
 ## Clocking
 Clocking is important for understanding how pipeline will be unrolled into sequentian code.
 Let's try multiframe example
