@@ -71,7 +71,7 @@ So you can make more visual-friendy diagramms. This code will have coffee-script
       dst.push tmp1+tmp2
       reduce_accumulator1 += v
 
-*BEWARE* `|` symbol must be at same position. Tabs are not allowed. In strict mode | allowed only at %10 columns for forcing better formating.
+*BEWARE* `|` symbol must be at same position. Tabs are not allowed. In strict mode `|` allowed only at `%10==0` columns for forcing better formating.
 
 ## Clocking
 Clocking is important for understanding how pipeline will be unrolled into sequentian code.
