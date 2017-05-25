@@ -24,11 +24,13 @@ _(incl. application edge cases)_
 * [algorithms samples J](http://code.jsoftware.com/wiki/Essays)
 ## Image processing
 * [wiki Digital image transformations](https://en.wikipedia.org/wiki/Digital_image_processing)
-* [OpenCV API](http://docs.opencv.org/2.4/modules/refman.html)
-* [Wolfram Mathematica image processing API](https://reference.wolfram.com/language/guide/ImageProcessing.html)
-* [Matlab image processing API](https://www.mathworks.com/products/image.html)
-* [ImageMagick API with NICE REAL examples](http://www.imagemagick.org/script/index.php)
-* [Matrox imaging library (MIL)](http://www.matrox.com/imaging/media/pdf/products/mil/b_mil.pdf)
+* Popular packages
+  * [OpenCV API](http://docs.opencv.org/2.4/modules/refman.html)
+  * [Wolfram Mathematica image processing API](https://reference.wolfram.com/language/guide/ImageProcessing.html)
+  * [Matlab image processing API](https://www.mathworks.com/products/image.html)
+  * [LabView image processing API](http://www.ni.com/example/6712/en/)
+  * [ImageMagick API with NICE REAL examples](http://www.imagemagick.org/script/index.php)
+  * [Matrox imaging library (MIL)](http://www.matrox.com/imaging/media/pdf/products/mil/b_mil.pdf)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
 * [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
