@@ -52,3 +52,13 @@
 * FPGA
   * Altera
   * Xilinx
+# Scope
+* Bash script replacement
+* Web
+  * Dynamic applications
+  * SPA
+  * Scraping
+* DB, events
+* Image processing
+* Simulators, solvers, complex game players or chat bots
+* Multi-threading, -machine, -architecture
