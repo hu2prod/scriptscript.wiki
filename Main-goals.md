@@ -52,6 +52,7 @@
 * FPGA
   * Altera
   * Xilinx
+* ??? Xeon PHI
 # Scope
 * Bash script replacement
 * Web
@@ -62,3 +63,4 @@
 * Image processing
 * Simulators, solvers, complex game assistants/stats-mans
 * Multi-threading, -machine, -architecture
+* Cryptography acceleration + fast prototyping
