@@ -14,3 +14,4 @@
 * You don't understand pipelines. Seriously, SS has average type inference and very strict operator set. Use TypeScript, CoffeeScript, LiveScript or IcedCoffeeScript instead, they have more pros.
 * You doesn't have at least fullHD screen. 40-52" 4k+ is recommended.
 * Probably you should not use vi/vim + SS. Notepad++/sublime is ok with coffeescript highlight plugin.
+* You blindly love tabs. Tabs are banned in SS.
