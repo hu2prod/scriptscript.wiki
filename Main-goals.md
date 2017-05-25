@@ -60,5 +60,5 @@
   * Scraping
 * DB, events
 * Image processing
-* Simulators, solvers, complex game players or chat bots
+* Simulators, solvers, complex game assistants/stats-mans or chat bots
 * Multi-threading, -machine, -architecture
