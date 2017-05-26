@@ -48,6 +48,7 @@ _(incl. application edge cases)_
 * [P language (manual)](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
 * Vaadin?
+* [RogueWave IMSL function catalog](http://docs.roguewave.com/imsl/c/2016/pdf/CNL2016FC.pdf)
 ## Distributed * (computing, caching, streaming)
 * [GridGain](https://habrahabr.ru/post/271475/)
 * [Akka](https://www.youtube.com/watch?v=Cc2QtbjUX60)
