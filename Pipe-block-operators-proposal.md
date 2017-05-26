@@ -41,6 +41,7 @@
   * reducer can be simple joiner to 1 frame
   * reducer can pass frames "as is"
   * bucket map can be implemented in per_bucket_reduce. Implementing it at bucket_reduce is not recommended for best latency, because per_bucket_reduce is N parallel operations, bucket_reduce at each stage reduce parallelism twice.
+  * This is original map-reduce by google. map should expose key that splits frames into different buckets. Reduce process per bucket. Result is array of reduce results, not scalar.
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
