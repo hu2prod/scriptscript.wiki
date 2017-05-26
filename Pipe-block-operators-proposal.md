@@ -36,6 +36,12 @@
   * `batch<1s>`
   * `batch<1000>` == `pack<1000>`
 
+# Bucket operators
+* `bucket_split({split_key_access_fn, per_bucket_map, per_bucket_reduce, bucket_reduce})` generic case
+  * reducer can be simple joiner to 1 frame
+  * reducer can pass frames "as is"
+  * bucket map can be implemented in per_bucket_reduce. Implementing it at bucket_reduce is not recommended for best latency, because per_bucket_reduce is N parallel operations, bucket_reduce at each stage reduce parallelism twice.
+
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
   * `unroll<4>`
