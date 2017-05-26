@@ -1,6 +1,8 @@
 # Block-template operator
 * Excellent parallel
   * `map(fn)`
+    * Note you can use map without specifying `map` function in pipelines.
+  * `map_join(fn)` result must be object. Adds keys to original frame-object and passes to next.
   * `filter(pred)`
 * Good parallel (local accumulators)
   * `reduce(fn)`         (makes sure that size >= 1)
@@ -31,10 +33,14 @@
 # Frame operators
 * `pack<3>` N frames into 1.
 * `unpack 'field'` 1 frame into N. (in fact combos with pack-blocking)
+  * You can add field with map_join function
 * `window<size,step=1>` e.g. `pack<3>` == `window<3,3>`
 * `batch<1s,1000>` collect all frames up to first limit: 1 sec or 1000 elements
   * `batch<1s>`
   * `batch<1000>` == `pack<1000>`
+* `in_frame<size_in,size_out>({frame_producer, pipeline, frame_reducer})`
+  * can be `in_frame<1,1>`
+  * can be `in_frame<1,N>` similar to `unpack`
 
 # Bucket operators
 * `bucket_split({split_key_access_fn, per_bucket_map, per_bucket_reduce, bucket_reduce})` generic case
@@ -42,6 +48,7 @@
   * reducer can pass frames "as is"
   * bucket map can be implemented in per_bucket_reduce. Implementing it at bucket_reduce is not recommended for best latency, because per_bucket_reduce is N parallel operations, bucket_reduce at each stage reduce parallelism twice.
   * This is original map-reduce by google. map should expose key that splits frames into different buckets. Reduce process per bucket. Result is array of reduce results, not scalar.
+    * For full compatibility you should use `map`+`unpack`, because original map can emit multiple key-value pairs.
 
 # Block operators
 * Pack each block to make it operational over N-subblock-frame
