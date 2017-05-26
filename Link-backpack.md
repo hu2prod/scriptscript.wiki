@@ -38,6 +38,8 @@ _(incl. application edge cases)_
 * [efg2 link collection for image processing](http://www.efg2.com/Lab/Library/ImageProcessing/Algorithms.htm)
 ## Power constructors
 * [d3 charts](https://d3js.org/)
+* [webix](https://webix.com/demos/)
+* [extjs](http://examples.sencha.com/extjs/6.5.0/examples)
 # Spherical
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
 * [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
