@@ -14,6 +14,8 @@
   * Best way to write parallel applications is not to have think about parallelism
   * Code should be agnostic about its execution mode
 * [Прикладная многопоточность](https://www.youtube.com/watch?v=8piqauDj2yo)
+* [Performance tips for 1M RPS (java)](https://www.youtube.com/watch?v=Q-7y1u9kZV0)
+  * Array of structures
 ## Visual languages
 * [almost all visual languages with screenshots](http://blog.interfacevision.com/design/design-visual-progarmming-languages-snapshots/)
 * [carbide](https://alpha.trycarbide.com/)
