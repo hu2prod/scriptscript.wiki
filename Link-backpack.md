@@ -47,6 +47,7 @@ _(incl. application edge cases)_
 * [J puzzles](http://code.jsoftware.com/wiki/Puzzles)
 * [Programming tasks with solutions](https://rosettacode.org/wiki/Category:Programming_Tasks)
 * [A list of practical projects that anyone can solve in any programming language](https://github.com/karan/Projects)
+* [Matyr's mega project ideas list](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/)
 # Experimental
 * [P language (manual)](https://github.com/p-org/P/blob/master/Doc/Manual/pmanual.pdf)
   * [demo](https://www.youtube.com/watch?v=R8ztpfMPs5c)
