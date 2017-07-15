@@ -61,6 +61,7 @@ op | meaning
 ?.|	Conditional property access
 ::|	Prototype
 ?::|	WTF
+?:||	Ternary
 ternary if else | ?:
 
 ### Questionable
@@ -74,4 +75,3 @@ op | op= | meaning
 ^^|^^=|		Logical XOR
 ++a|	|	Prefix increment
 --a|	|	Prefix decrement
-?:|	|	Ternary
