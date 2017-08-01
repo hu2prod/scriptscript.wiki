@@ -17,9 +17,9 @@ op | op= | meaning
 and|and=|	Type dependent AND
 or|or=|		Type dependent OR
 xor|xor=|	Type dependent XOR
+not||		Type dependent NOT
 ~||		Bitwise NOT
 !||		Logical NOT
-not||		Logical NOT
 <<|<<=|		Bitwise left shift
 \>>|\>>=|		Bitwise right shift
 \>>>|\>>>=|	Bitwise unsigned right shift
