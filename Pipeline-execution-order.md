@@ -4,9 +4,6 @@
 ## 1-frame
 Simplest example
 
-    "hello world" | stdout
-All scalars are implicitly wrapped into 1-length array, so previous code is equivalent to
-
     ["hello world"] | stdout
 
 This code will have coffee-script equivalent
@@ -23,12 +20,12 @@ because we detected that frame count == 1
 You can use identifier for sources, sinks and intermediate connections. There are equivalent pipelines:
 
 
-    src = "hello world"
+    src = ["hello world"]
     src | stdout
 
 Same
 
-    "hello world" | dst
+    ["hello world"] | dst
     dst | stdout
 
 ## Split
