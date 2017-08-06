@@ -174,3 +174,11 @@ in CoffeeScript
     console.log dst
 
 You can make lazy calculations with pipelines. Alias with no use will be cutted by compiler. Alias that are not 100% be accessed will call function-wrapper that have all needed logic only if that calculation is really needed.
+
+## Experimental
+argument count + type autodetect
+
+   [1,2,3] | (t)->t            | res # this is map
+   [1,2,3] | (a,b)->a,b        | res # this is reduce
+   [1,2,3] | (a,cb)->cb(a)     | res # this is async map
+   [1,2,3] | (a,b,cb)->cb(a+b) | res # this is async reduce
